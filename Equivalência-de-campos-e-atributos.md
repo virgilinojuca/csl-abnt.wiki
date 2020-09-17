@@ -116,6 +116,6 @@
 | URL | URL | `URL` | Várias |  |
 | Version | Versão | `version` | **Software**<sup>`EN`</sup>/**Programa**<sup>`PT`</sup>
 | Volume | Volume | `volume` | Várias | 
-| Website Title |  | `container-title` | **Web Page**<sup>`EN`</sup>/**Página web**<sup>`PT`</sup>
+| Website Title | Título do site | `container-title` | **Web Page**<sup>`EN`</sup>/**Página web**<sup>`PT`</sup>
 | Website Type | Tipo de site | `genre` | **Blog Post**<sup>`EN`</sup>/**Envio de blog**<sup>`PT`</sup><br />**Web Page**<sup>`EN`</sup>/**Página web**<sup>`PT`</sup>
 | Words By | Escrito por | ⚠️ Informação perdida ao exportar para CSL JSON | **Audio Recording**<sup>`EN`</sup>/**Gravação de áudio**<sup>`PT`</sup> | O letrista de uma canção
